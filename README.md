@@ -62,12 +62,12 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 <details><summary><b>Languages across my public repos</b></summary>
 
 ```text
-TypeScript   ███████████████████░░░░░░  74.6%
-PHP          ██░░░░░░░░░░░░░░░░░░░░░░░   9.3%
-Java         ██░░░░░░░░░░░░░░░░░░░░░░░   8.4%
+TypeScript   ██████████████████░░░░░░░  72.8%
+PHP          ██░░░░░░░░░░░░░░░░░░░░░░░   9.0%
+Java         ██░░░░░░░░░░░░░░░░░░░░░░░   8.1%
 JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░░   4.4%
-Vue          █░░░░░░░░░░░░░░░░░░░░░░░░   2.7%
-C++          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.4%
+Vue          █░░░░░░░░░░░░░░░░░░░░░░░░   2.6%
+Astro        █░░░░░░░░░░░░░░░░░░░░░░░░   2.6%
 ```
 </details>
 

@@ -15,7 +15,6 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 | **StockOps** | Inventory and point-of-sale system with an admin dashboard and a full-page POS. | Next.js, TypeScript, Express, Prisma | [Live](https://fit-uzbea-frontend.vercel.app) · [Code](https://github.com/sunbeam20/fit.uzbea.frontend) |
 | **Tinker Tools** | A hub of free, browser-only tools, led by a CV builder with ATS-friendly PDF, DOCX and PNG export. | React, TypeScript, Vite | [Code](https://github.com/sunbeam20/cv-builder) |
 | **Multi-vendor Ecommerce** | Multi-vendor online store with cart, orders, seller dashboard and a Dialogflow chatbot. | Laravel 10, PHP, MySQL, Blade | [Code](https://github.com/sunbeam20/Ecommerce-Laravel) |
-| **Subscription Tracker API** | REST API for tracking subscriptions, with JWT auth and Arcjet rate limiting and bot protection. | Node.js, Express, MongoDB, JWT | [Code](https://github.com/sunbeam20/subscription-tracker) |
 
 ## Recently active
 

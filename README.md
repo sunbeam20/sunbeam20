@@ -19,11 +19,11 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 
 ## Recently active
 
+- [**sunbeam20.github.io**](https://github.com/sunbeam20/sunbeam20.github.io) – Portfolio site, generated from career.yaml <sub>(2026-12-13)</sub>
 - [**BookStore-MERN-**](https://github.com/sunbeam20/BookStore-MERN-) – Full-stack bookstore CRUD app on the MERN stack (MongoDB, Express, React, Node.js) <sub>(2026-12-13)</sub>
 - [**vue**](https://github.com/sunbeam20/vue) – Final year project: ecommerce web app with a Vue 3 front end and a Laravel REST API <sub>(2026-12-13)</sub>
 - [**Ecommerce-Laravel**](https://github.com/sunbeam20/Ecommerce-Laravel) – Multi-vendor online store in Laravel 10 with cart, orders, seller dashboard and a Dialogflow chatbot <sub>(2026-12-13)</sub>
 - [**subscription-tracker**](https://github.com/sunbeam20/subscription-tracker) – Subscription tracking REST API with Node.js, Express, MongoDB, JWT auth and Arcjet rate limiting <sub>(2026-12-13)</sub>
-- [**fit.uzbea.backend**](https://github.com/sunbeam20/fit.uzbea.backend) – StockOps API: inventory and point-of-sale backend with Express 5, Prisma and PostgreSQL <sub>(2026-12-13)</sub>
 
 ## Experience
 
@@ -63,7 +63,7 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 <details><summary><b>Languages across my public repos</b></summary>
 
 ```text
-TypeScript   ███████████████████░░░░░░  74.8%
+TypeScript   ███████████████████░░░░░░  74.6%
 PHP          ██░░░░░░░░░░░░░░░░░░░░░░░   9.3%
 Java         ██░░░░░░░░░░░░░░░░░░░░░░░   8.4%
 JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░░   4.4%

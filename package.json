@@ -1,0 +1,7 @@
+{
+  "name": "profile-readme",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node scripts/build-readme.mjs" },
+  "dependencies": { "yaml": "^2.6.0" }
+}

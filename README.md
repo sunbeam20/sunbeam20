@@ -4,7 +4,7 @@
 
 Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle. I build business software end to end: ERP modules and reporting, inventory and point-of-sale systems, online stores, and browser tools. Before that I automated workflows with Python, Selenium and Google Apps Script.
 
-🌐 [Portfolio](https://sunbeam20.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/sunbeam20/)
+🌐 [Portfolio](https://sunbeam20.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/sunbeam20/) · ✉️ [Email](mailto:sunbeam20@outlook.com)
 
 > 🟢 **Open to freelance projects:** business web apps, ERP modules, inventory & POS, ecommerce and automation. [Get in touch](https://sunbeam20.github.io/#contact).
 
@@ -18,7 +18,7 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 
 ## Recently active
 
-- [**sunbeam20.github.io**](https://github.com/sunbeam20/sunbeam20.github.io) – Portfolio site, generated from career.yaml <sub>(2026-12-13)</sub>
+- [**sunbeam20.github.io**](https://github.com/sunbeam20/sunbeam20.github.io) – Portfolio site, generated from career.yaml <sub>(2026-12-15)</sub>
 - [**BookStore-MERN-**](https://github.com/sunbeam20/BookStore-MERN-) – Full-stack bookstore CRUD app on the MERN stack (MongoDB, Express, React, Node.js) <sub>(2026-12-13)</sub>
 - [**vue**](https://github.com/sunbeam20/vue) – Final year project: ecommerce web app with a Vue 3 front end and a Laravel REST API <sub>(2026-12-13)</sub>
 - [**Ecommerce-Laravel**](https://github.com/sunbeam20/Ecommerce-Laravel) – Multi-vendor online store in Laravel 10 with cart, orders, seller dashboard and a Dialogflow chatbot <sub>(2026-12-13)</sub>

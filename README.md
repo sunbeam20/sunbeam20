@@ -18,8 +18,8 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 
 ## Recently active
 
+- [**cv-builder**](https://github.com/sunbeam20/cv-builder) – Fully client-side CV/resume and cover-letter builder with ATS-friendly PDF/DOCX/PNG export <sub>(2026-12-20)</sub>
 - [**sunbeam20.github.io**](https://github.com/sunbeam20/sunbeam20.github.io) – Portfolio site, generated from career.yaml <sub>(2026-12-19)</sub>
-- [**cv-builder**](https://github.com/sunbeam20/cv-builder) – Fully client-side CV/resume and cover-letter builder with ATS-friendly PDF/DOCX/PNG export <sub>(2026-12-19)</sub>
 - [**BookStore-MERN-**](https://github.com/sunbeam20/BookStore-MERN-) – Full-stack bookstore CRUD app on the MERN stack (MongoDB, Express, React, Node.js) <sub>(2026-12-13)</sub>
 - [**vue**](https://github.com/sunbeam20/vue) – Final year project: ecommerce web app with a Vue 3 front end and a Laravel REST API <sub>(2026-12-13)</sub>
 - [**Ecommerce-Laravel**](https://github.com/sunbeam20/Ecommerce-Laravel) – Multi-vendor online store in Laravel 10 with cart, orders, seller dashboard and a Dialogflow chatbot <sub>(2026-12-13)</sub>
@@ -62,12 +62,12 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 <details><summary><b>Languages across my public repos</b></summary>
 
 ```text
-TypeScript   ██████████████████░░░░░░░  72.6%
-PHP          ██░░░░░░░░░░░░░░░░░░░░░░░   9.0%
-Java         ██░░░░░░░░░░░░░░░░░░░░░░░   8.1%
-JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░░   4.4%
-Astro        █░░░░░░░░░░░░░░░░░░░░░░░░   2.9%
-Vue          █░░░░░░░░░░░░░░░░░░░░░░░░   2.6%
+TypeScript   ████████████████████░░░░░  79.0%
+PHP          ██░░░░░░░░░░░░░░░░░░░░░░░   6.9%
+Java         ██░░░░░░░░░░░░░░░░░░░░░░░   6.2%
+JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░░   3.4%
+Astro        █░░░░░░░░░░░░░░░░░░░░░░░░   2.2%
+Vue          ░░░░░░░░░░░░░░░░░░░░░░░░░   2.0%
 ```
 </details>
 

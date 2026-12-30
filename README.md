@@ -13,16 +13,16 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **StockOps** | Inventory and point-of-sale system with an admin dashboard and a full-page POS. | Next.js, TypeScript, Express, Prisma | [Live](https://fit-uzbea-frontend.vercel.app) · [Code](https://github.com/sunbeam20/fit.uzbea.frontend) |
-| **Tinker Tools** | A hub of free, browser-only tools, led by a CV builder with ATS-friendly PDF, DOCX and PNG export. | React, TypeScript, Vite | [Live](https://sunbeam20.github.io/cv-builder/) · [Code](https://github.com/sunbeam20/cv-builder) |
+| **Tinker Tools** | A hub of free, browser-only tools, led by a CV builder with ATS-friendly PDF, DOCX and PNG export. | React, TypeScript, Vite | [Live](https://sunbeam20.github.io/cv-builder/) · [Code](https://github.com/sunbeam20/cv-builder) · ★ 1 |
 | **Lumora** | Online store for home and lifestyle products, with a storefront, an admin console, bKash, bank-transfer and Cash-on-Delivery payments, store credit and an English/Bangla interface. | React, Vite, Tailwind CSS, Node.js | — |
 
 ## Recently active
 
-- [**cv-builder**](https://github.com/sunbeam20/cv-builder) – Fully client-side CV/resume and cover-letter builder with ATS-friendly PDF/DOCX/PNG export <sub>(2026-12-20)</sub>
+- [**BookStore-MERN-**](https://github.com/sunbeam20/BookStore-MERN-) – Full-stack bookstore CRUD app on the MERN stack (MongoDB, Express, React, Node.js) <sub>(2026-12-30)</sub>
+- [**fit.uzbea.backend**](https://github.com/sunbeam20/fit.uzbea.backend) – StockOps API: inventory and point-of-sale backend with Express 5, Prisma and PostgreSQL <sub>(2026-12-30)</sub>
+- [**cv-builder**](https://github.com/sunbeam20/cv-builder) – Fully client-side CV/resume and cover-letter builder with ATS-friendly PDF/DOCX/PNG export <sub>(2026-12-30)</sub>
+- [**fit.uzbea.frontend**](https://github.com/sunbeam20/fit.uzbea.frontend) – StockOps web app: inventory admin and full-page POS in Next.js 15, Tailwind and RTK Query <sub>(2026-12-30)</sub>
 - [**sunbeam20.github.io**](https://github.com/sunbeam20/sunbeam20.github.io) – Portfolio site, generated from career.yaml <sub>(2026-12-19)</sub>
-- [**BookStore-MERN-**](https://github.com/sunbeam20/BookStore-MERN-) – Full-stack bookstore CRUD app on the MERN stack (MongoDB, Express, React, Node.js) <sub>(2026-12-13)</sub>
-- [**vue**](https://github.com/sunbeam20/vue) – Final year project: ecommerce web app with a Vue 3 front end and a Laravel REST API <sub>(2026-12-13)</sub>
-- [**Ecommerce-Laravel**](https://github.com/sunbeam20/Ecommerce-Laravel) – Multi-vendor online store in Laravel 10 with cart, orders, seller dashboard and a Dialogflow chatbot <sub>(2026-12-13)</sub>
 
 ## Experience
 
@@ -62,7 +62,7 @@ Full-stack developer working across React, Next.js, Node.js, Laravel and Oracle.
 <details><summary><b>Languages across my public repos</b></summary>
 
 ```text
-TypeScript   ████████████████████░░░░░  79.0%
+TypeScript   ████████████████████░░░░░  78.5%
 PHP          ██░░░░░░░░░░░░░░░░░░░░░░░   6.9%
 Java         ██░░░░░░░░░░░░░░░░░░░░░░░   6.2%
 JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░░   3.4%
